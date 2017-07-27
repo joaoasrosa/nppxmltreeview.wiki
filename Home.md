@@ -7,7 +7,7 @@ The greatest text editor all-around is Notepad++. And we like to create, edit an
 ## How can I install it?
 Use the Notepad++ Plugin Manager. Search for the "Npp Xml Treeview" plugin.
 
-In alternative, download the latest stable release ([Paris](https://github.com/joaoasrosa/nppxmltreeview/releases/tag/Paris-v1.4.0.45)). Unzip it and copy the content to the `\plugins` subfolder of the Notepad++ Install Folder (If you have a previous version you need to replace it).
+In alternative, download the latest stable release ([London](https://github.com/joaoasrosa/nppxmltreeview/releases/tag/London-v1.5.0.51)). Unzip it and copy the content to the `\plugins` subfolder of the Notepad++ Install Folder (If you have a previous version you need to replace it).
 
 ## What are the pre-requisites?
 The plugin was developed using .NET Framework 3.5. Make sure that is installed on your machine.
