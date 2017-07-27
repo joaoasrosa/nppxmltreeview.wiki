@@ -5,7 +5,7 @@ Is a plugin for Notepad++ to display an XML document in a graphical fashion.
 The greatest text editor all-around is Notepad++. And we like to create, edit and view everything in one place. This plugin do not pretend to replace any XML product but is a helper to visualise an XML document
 
 ## How can I install it?
-Use the Notepad++ Plugin Manager. Search for the XML Treeview plugin.
+Use the Notepad++ Plugin Manager. Search for the "Npp Xml Treeview" plugin.
 
 In alternative, download the latest stable release ([Paris](https://github.com/joaoasrosa/nppxmltreeview/releases/tag/Paris-v1.4.0.45)). Unzip it and copy the content to the `\plugins` subfolder of the Notepad++ Install Folder (If you have a previous version you need to replace it).
 
